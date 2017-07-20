@@ -3,5 +3,6 @@ React JSX Highcharts provides multiple components for all the different series t
 **Note** Requires an [[id prop|id-props-(important!)]]
 
 Currently React JSX Highcharts provides...
-`AreaRangeSeries`, `AreaSeries`, `AreaSplineRangeSeries`, `AreaSplineSeries`, `BarSeries`, `BoxPlotSeries`, `BubbleSeries`, `CandlestickSeries`, `ColumnRangeSeries`, `ColumnSeries`, `ErrorBarSeries`, `FlagSeries`, `FunnelSeries`, `LineSeries`, `OHLCSeries`, `PieSeries`, `PolygonSeries`, `PyramidSeries`, `ScatterSeries`, `SeriesProvider`, `SplineSeries` and `WaterfallSeries`.
+`AreaRangeSeries`, `AreaSeries`, `AreaSplineRangeSeries`, `AreaSplineSeries`, `BarSeries`, `BoxPlotSeries`, `BubbleSeries`, `CandlestickSeries`, `ColumnRangeSeries`, `ColumnSeries`, `ErrorBarSeries`, `FlagSeries`, `FunnelSeries`, `LineSeries`, `OHLCSeries`, `PieSeries`, `PolygonSeries`, `PyramidSeries`, `ScatterSeries`, `SeriesProvider`, `SplineSeries` and `WaterfallSeries`. If you find one is missing you can use the `Series` directly `<Series type="someType" id="a" />`
 
+In the vast majority of cases, a series should be wrapped in an [[Axis|Axes]] component.
