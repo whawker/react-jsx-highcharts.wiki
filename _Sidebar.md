@@ -4,3 +4,4 @@
 
 # Components
 * [[Axes|Axes]]
+* [[Series|Series]]
