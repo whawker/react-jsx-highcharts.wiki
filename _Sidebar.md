@@ -1,5 +1,5 @@
 # Basics
-* [[Intro|React-JSX-Highcharts]]
+* [[Intro|Home]]
 * [[id props (important!)|id-props-(important!)]]
 
 # Components
