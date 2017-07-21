@@ -21,7 +21,9 @@ tooltip: {
 We aim to pass all configuration options using the same name, so we use [Highcharts' documentation](http://api.highcharts.com/highcharts) to figure out how to achieve the same with React JSX Highcharts.
 
 ### Note:
-The single exception to the above, is where Highcharts **events** are concerned. Instead of passing `events` as an object, we use the React convention *onEventName*.
+There are **two** exceptions to the above;
+#### Exception 1
+Where Highcharts **events** are concerned - instead of passing `events` as an object, we use the React convention *onEventName*.
 
 #### Example
 ```jsx
@@ -35,4 +37,12 @@ series: [{
   data: myData,
   events: { hide: this.handleHide, show: this.handleShow }
 }]
+```
+
+#### Exception 2
+`text` configuration options are passed as a React child
+
+#### Example
+```
+<Title>Some Text Here</Title>
 ```
