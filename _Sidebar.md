@@ -9,3 +9,4 @@
 
 # Helpers
 * [[Sparklines|Sparklines]]
+* [[Debugging|Debugging]]
