@@ -24,6 +24,7 @@ It also exposes Highcharts Chart methods directly **properly scoped to the chart
 
 This HOC injects the following props:
 * `getAxis` - Returns the Highcharts axis instance
+* `getChart` - Returns the Highcharts chart instance
 * `get` - The [`Chart.get`](http://api.highcharts.com/highcharts/Chart.get) method, properly scoped to the chart instance
 
 It also exposes Highcharts Axis methods directly **properly scoped to the *axis* instance**
@@ -41,6 +42,7 @@ It also exposes Highcharts Axis methods directly **properly scoped to the *axis*
 
 This HOC injects the following props:
 * `getSeries` - Returns the Highcharts series instance
+* `getChart` - Returns the Highcharts chart instance
 * `get` - The [`Chart.get`](http://api.highcharts.com/highcharts/Chart.get) method, properly scoped to the chart instance
 
 It also exposes Highcharts Series methods directly **properly scoped to the *series* instance**
