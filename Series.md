@@ -9,3 +9,12 @@ Currently React JSX Highcharts provides...
 
 If you find the series component you need is missing you can use the `Series` directly `<Series type="someType" id="a" />`
 
+#### Example
+```jsx
+<YAxis id="number">
+  <YAxis.Title>My Axis Title</YAxis.Title>
+  <AreaSeries id="my-area" data={areaData} />
+  <LineSeries id="my-line" data={lineData} />
+  <SplineSeries id="my-spline" data={splineData} /> 
+</YAxis>
+```
