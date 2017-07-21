@@ -50,7 +50,6 @@ series: [{
 This would correspond to the Highcharts configuration
 ```js
 title: {
-  enabled: true,
   text: 'Some Text Here'
 }
 ```
