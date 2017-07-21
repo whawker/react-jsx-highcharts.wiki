@@ -6,6 +6,7 @@
 # Components
 * [[Axes|Axes]]
 * [[Series|Series]]
+* [[Higher Order Components|Higher-Order-Components]]
 
 # Helpers
 * [[Sparklines|Sparklines]]
