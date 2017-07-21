@@ -43,6 +43,6 @@ series: [{
 `text` configuration options are passed as a React child
 
 #### Example
-```
+```jsx
 <Title>Some Text Here</Title>
 ```
