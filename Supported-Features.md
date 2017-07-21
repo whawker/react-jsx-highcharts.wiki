@@ -37,6 +37,6 @@ const plotOptions = {
 
 ##### Highstock
 * All of the above plus....
-* [`navigator`](http://api.highcharts.com/highstock/navigator) via `<Navigator/>`
+* [`navigator`](http://api.highcharts.com/highstock/navigator) via `<Navigator />`
 * [`rangeSelector`](http://api.highcharts.com/highstock/rangeSelector) via `<RangeSelector />`
 * [`scrollbar`](http://api.highcharts.com/highstock/scrollbar) via `<Scrollbar />`
