@@ -9,4 +9,5 @@
 
 # Helpers
 * [[Sparklines|Sparklines]]
+* [[Navigator Series (Highstock)|Navigator-Series-(Highstock)]]
 * [[Debugging|Debugging]]
