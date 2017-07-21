@@ -32,6 +32,8 @@ const plotOptions = {
 * [`title`](http://api.highcharts.com/highcharts/title) via `<Title />`
 * [`tooltip`](http://api.highcharts.com/highcharts/tooltip) via `<Tooltip />`
 * [`xAxis`](http://api.highcharts.com/highcharts/xAxis) and [`yAxis`](http://api.highcharts.com/highcharts/yAxis) see [[Axes|Axes]]
+* [`plotBands`](http://api.highcharts.com/highcharts/xAxis.plotBands) via `<PlotBand /> - must be a child of the appropriate axis
+* [`plotLines`](http://api.highcharts.com/highcharts/xAxis.plotLines) via `<PlotLine /> - must be a child of the appropriate axis
 
 ##### Highstock
 * All of the above plus....
