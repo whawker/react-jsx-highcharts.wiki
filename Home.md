@@ -1,5 +1,5 @@
 # Intro
-The intention of this library is to provide a very thin abstraction of Highcharts using React components. This has been achieved by passing Highcharts configuration options as component properties.
+The intention of this library is to provide a very thin abstraction of Highcharts using React components. This has been achieved by passing Highcharts configuration options as component props.
 
 In the vast majority of cases, the name of the configuration option, and the name of the component prop are the same.
 
