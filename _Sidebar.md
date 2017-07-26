@@ -1,6 +1,6 @@
 # Basics
 * [[Intro|Home]]
-* [[Highcharts or Highstock?|Highcharts-or-Highstock%3F]]
+* [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
 * [[id props (important!)|id-props-(important!)]]
 
