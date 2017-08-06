@@ -3,6 +3,7 @@
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
 * [[id props (important!)|id-props-(important!)]]
+* [[Immutable.js Support|Immutable.js-Support]]
 
 # Components
 * [[Axes|Axes]]
