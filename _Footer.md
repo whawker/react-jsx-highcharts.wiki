@@ -1,1 +1,1 @@
-NPM links: [`react-jsx-highcharts`](https://www.npmjs.com/package/react-jsx-highcharts) **|** [`react-jsx-highstock`](https://www.npmjs.com/package/react-jsx-highstock) Examples: [whawker.github.io/react-jsx-highcharts/examples](https://whawker.github.io/react-jsx-highcharts/examples/index.html)
+NPM links: [`react-jsx-highcharts`](https://www.npmjs.com/package/react-jsx-highcharts) **|** [`react-jsx-highstock`](https://www.npmjs.com/package/react-jsx-highstock) Examples: [whawker.github.io](https://whawker.github.io/react-jsx-highcharts/examples/index.html)
