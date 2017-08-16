@@ -1,4 +1,4 @@
-React JSX Highcharts supports X and Y axes via it's `<XAxis />` and `<YAxis />` components (there is no support for Z axes - or 3D charts at this time)
+React JSX Highcharts supports X, Y and Z axes via it's `<XAxis />`, `<YAxis />` and `<ZAxis />` components.
 
 #### `<YAxis />`
 **Note**: Requires an [[id prop|id-props-(important!)]]
@@ -12,8 +12,14 @@ Has a different default `type` depending on chart context - the same behaviour h
 * When contained in a `<HighchartsChart />`, defaults to type `linear`.
 * When contained in a `<HighchartsStockChart/>`, defaults to type `datetime`.
 
-#### `<XAxis.Title />` and `<YAxis.Title />`
-Helper components for passing [title configuration](http://api.highcharts.com/highcharts/xAxis.title), except the `text` prop is inferred from React's special `children` prop.
+#### `<ZAxis />`
+**Note**: has a default `id` of `zAxis` that *cannot* be overridden (as you can only have one Z axis)
+
+Just like [Highcharts](http://api.highcharts.com/highcharts/zAxis.type), defaults to type `linear`, if no type provided.
+
+#### Axis Titles
+Via the `<XAxis.Title />`, `<YAxis.Title />` and `<ZAxis.Title />` components.
+These are helper components for passing [title configuration](http://api.highcharts.com/highcharts/xAxis.title), except the `text` prop is inferred from React's special `children` prop.
 
 #### Note
 Events are passed as *onEventName*, rather than passing an `events` object.
