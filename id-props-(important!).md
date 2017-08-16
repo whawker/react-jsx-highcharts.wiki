@@ -3,6 +3,8 @@
 ### Important!
 React JSX Highcharts requires the `id` prop, for every **Axis**, **Series** or **PlotLine/PlotBand** you create. This is to ensure that we interact with the correct Highcharts configuration options behind the scenes.
 
+Every ID must be unique, across the entire chart (i.e. a series cannot have the same ID as an axis)
+
 **If you omit the `id` prop from any of the above, your component will not be rendered**
 
 ### Note:
