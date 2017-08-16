@@ -1,4 +1,4 @@
-React JSX Highcharts provided a helper component for Sparklines - `<HighchartsSparkline />`
+React JSX Highcharts provides a helper component for Sparklines - `<HighchartsSparkline />`
 
 At the minimum `<HighchartsSparkline />` expects a series to be passed as a child component
 
