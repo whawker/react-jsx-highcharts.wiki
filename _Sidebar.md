@@ -12,5 +12,6 @@
 
 # Helpers
 * [[Sparklines|Sparklines]]
+* [[3D Charts|3D-Charts]]
 * [[Navigator Series (Highstock)|Navigator-Series-(Highstock)]]
 * [[Debugging|Debugging]]
