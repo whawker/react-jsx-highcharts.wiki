@@ -1,5 +1,6 @@
 # Basics
 * [[Intro|Home]]
+* [[Upgrading from 1.x to 2.x|Upgrading-from-1.x-to-2.x]]
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
 * [[id props (important!)|id-props-(important!)]]
