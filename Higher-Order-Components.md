@@ -1,11 +1,48 @@
 React JSX Highcharts exposes powerful [Higher Order Components](https://facebook.github.io/react/docs/higher-order-components.html) that allow you to create your own components that interact with the chart instance.
 
 These are:
+* `withHighcharts`
 * `provideChart`
 * `provideAxis`
 * `provideSeries`
 
 These components inject functions into your component via props, that allow you to interact with the Highcharts chart instance directly.
+
+### `withHighcharts` (version 2.0.0+)
+This is the only required HOC for normal usage, this is used to inject the Highcharts global into your chart. This allows you to modify the Highcharts global with custom functionality, or use a specific import path for Highcharts - for instance to use Highcharts in "styled mode" ([example](https://whawker.github.io/react-jsx-highcharts/examples/StyleByCSS/index.html))
+
+This HOC can be used at the component level, or the application root to provide your Chart components with a Highcharts object to interact with.
+
+#### Example 1 - Component Level
+```jsx
+import { withHighcharts, HighchartsChart, Chart, /* etc... */ } from 'react-jsx-highcharts';
+import Highcharts from 'highcharts/js/highcharts'; // Highcharts styled mode
+
+const MyChart = ({ data }) => (
+  <HighchartsChart>
+    <Chart />
+    // etc
+  </HighchartsChart>
+);
+export default withHighcharts(MyChart, Highcharts);
+```
+
+#### Example 2 - At application root
+```jsx
+import { withHighcharts } from 'react-jsx-highcharts';
+import Highcharts from 'highcharts/highstock'; // Highstock
+
+const App = () => (
+  <div>
+    <Header />
+    // etc
+  </div>
+);
+export default withHighcharts(App, Highcharts);
+```
+
+This HOC injects the following props:
+* `getHighcharts` - Returns the Highcharts global, provided via with `withHighcharts`.
 
 ### `provideChart`
 This HOC injects the following props:
