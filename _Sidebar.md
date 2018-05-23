@@ -5,6 +5,7 @@
 * [[Supported Features|Supported-Features]]
 * [[id props (important!)|id-props-(important!)]]
 * [[Immutable.js Support|Immutable.js-Support]]
+* [[Highcharts error #17|Highcharts-error-%2313]]
 
 # Components
 * [[Axes|Axes]]
