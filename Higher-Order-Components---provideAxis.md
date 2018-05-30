@@ -1,4 +1,6 @@
 # `provideAxis`
+**Note** A component wrapped with this HOC must be rendered with an `axisId` prop - referring to the `id` of the axis you wish to interact with.
+
 This HOC injects a **single** prop
 > `getAxis`
 
