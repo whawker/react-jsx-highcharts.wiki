@@ -45,48 +45,23 @@ This HOC injects the following props:
 * `getHighcharts` - Returns the Highcharts global, provided via with `withHighcharts`.
 
 ### `provideChart`
-This HOC injects the following props:
-* `getChart` - Returns the Highcharts chart instance
-* `getChartType` - Returns `chart` or `stockChart` depending on the whether the chart is a Highcharts chart, or Highstock chart
+[[Version 3+|Higher-Order-Components---provideChart]]
 
-It also exposes Highcharts Chart methods directly **properly scoped to the chart instance**
-* `get` - The [`Chart.get`](http://api.highcharts.com/highcharts/Chart.get) method
-* `update` - The [`Chart.update`](http://api.highcharts.com/highcharts/Chart.update) method
-* `addAxis` - The [`Chart.addAxis`](http://api.highcharts.com/highcharts/Chart.addAxis) method
-* `addSeries` - The [`Chart.addSeries`](http://api.highcharts.com/highcharts/Chart.addSeries) method
-* `setTitle` - The [`Chart.setTitle`](http://api.highcharts.com/highcharts/Chart.setTitle) method
+[[Version 2 and below|Higher-Order-Components---provideChart-(v2-and-below)]]
 
 ### `provideAxis`
 **Note** A component wrapped with this HOC must be rendered with an `axisId` prop - referring to the `id` of the axis you wish to interact with.
 
-This HOC injects the following props:
-* `getAxis` - Returns the Highcharts axis instance
-* `getChart` - Returns the Highcharts chart instance
-* `get` - The [`Chart.get`](http://api.highcharts.com/highcharts/Chart.get) method, properly scoped to the chart instance
+[[Version 3+|Higher-Order-Components---provideAxis]]
 
-It also exposes Highcharts Axis methods directly **properly scoped to the *axis* instance**
-* `update` - The [`Axis.update`](http://api.highcharts.com/highcharts/Axis.update) method
-* `remove` - The [`Axis.remove`](http://api.highcharts.com/highcharts/Axis.remove) method
-* `getExtremes` - The [`Axis.getExtremes`](http://api.highcharts.com/highcharts/Axis.getExtremes) method
-* `setExtremes` - The [`Axis.setExtremes`](http://api.highcharts.com/highcharts/Axis.setExtremes) method
-* `addPlotBand` - The [`Axis.addPlotBand`](http://api.highcharts.com/highcharts/Axis.addPlotBand) method
-* `addPlotLine` - The [`Axis.addPlotLine`](http://api.highcharts.com/highcharts/Axis.addPlotLine) method
-* `removePlotBand` - The [`Axis.removePlotBand`](http://api.highcharts.com/highcharts/Axis.removePlotBand) method
-* `removePlotLine` - The [`Axis.removePlotLine`](http://api.highcharts.com/highcharts/Axis.removePlotLine) method
+[[Version 2 and below|Higher-Order-Components---provideAxis-(v2-and-below)]]
 
 ### `provideSeries`
 **Note** A component wrapped with this HOC must be rendered with a `seriesId` prop - referring to the `id` of the series you wish to interact with.
 
-This HOC injects the following props:
-* `getSeries` - Returns the Highcharts series instance
-* `getChart` - Returns the Highcharts chart instance
-* `get` - The [`Chart.get`](http://api.highcharts.com/highcharts/Chart.get) method, properly scoped to the chart instance
+[[Version 3+|Higher-Order-Components---provideSeries]]
 
-It also exposes Highcharts Series methods directly **properly scoped to the *series* instance**
-* `update` - The [`Series.update`](http://api.highcharts.com/highcharts/Series.update) method
-* `remove` - The [`Series.remove`](http://api.highcharts.com/highcharts/Series.remove) method
-* `setData` - The [`Series.setData`](http://api.highcharts.com/highcharts/Series.setData) method
-* `setVisible` - The [`Series.setVisible`](http://api.highcharts.com/highcharts/Series.setVisible) method
+[[Version 2 and below|Higher-Order-Components---provideSeries-(v2-and-below)]]
 
 #### Example
 See the [Custom Components example](https://whawker.github.io/react-jsx-highcharts/examples/CustomComponent/index.html) - taking note of the last line `provideAxis(DateRangePickers)`
