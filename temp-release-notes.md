@@ -14,9 +14,9 @@ v3 is built on top of the new Context API added in [React 16.3](https://reactjs.
 While polyfills for React 15 exist, I want to minimise the amount of use cases supported, at least until I get some help maintaining from the community :pray: 
 
 ### Updates to the Higher Order components (Providers)
-This is an advanced feature, which few people use, but if this impacts you, [see the guide here](https://github.com/whawker/react-jsx-highcharts/wiki/Upgrading-from-2.x-to-3.x#updates-to-the-higher-order-components-providers)
+This is an advanced feature, which few people use, but if this impacts you [see the guide here](https://github.com/whawker/react-jsx-highcharts/wiki/Upgrading-from-2.x-to-3.x#updates-to-the-higher-order-components-providers)
 
-## New features!
+# New features!
 
 ### `id` props are no longer required
 
