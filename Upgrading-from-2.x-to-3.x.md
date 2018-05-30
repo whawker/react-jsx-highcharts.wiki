@@ -30,13 +30,13 @@ this.props.getChart();
 Object Property | Description | v2 Equivalent
 --- | --- | ---
 `object` | The Highcharts chart instance | `this.props.getChart`
+`type` | The type of chart, either 'chart' or 'stockChart' | `this.props.getChartType`
 `get` | The [get](https://api.highcharts.com/class-reference/Highcharts.Chart#get) function | `this.props.get`
 `addAxis` | The [addAxis](https://api.highcharts.com/class-reference/Highcharts.Chart#addAxis) function | `this.props.addAxis`
 `addSeries` | The [addSeries](https://api.highcharts.com/class-reference/Highcharts.Chart#addSeries) function | `this.props.addSeries`
 `setTitle` | The [setTitle](https://api.highcharts.com/class-reference/Highcharts.Chart#setTitle) function | `this.props.setTitle`
 `showLoading` | The [showLoading](https://api.highcharts.com/class-reference/Highcharts.Chart#showLoading) function | `this.props.showLoading`
 `hideLoading` | The [hideLoading](https://api.highcharts.com/class-reference/Highcharts.Chart#hideLoading) function | `this.props.hideLoading`
-`getType` | The type of chart, either 'chart' or 'stockChart' | `this.props.getChartType`
 
 
 #### `provideAxis` HOC changes
@@ -85,6 +85,7 @@ Object Property | Description | v2 Equivalent
 --- | --- | ---
 `object` | The Highcharts series instance | `this.props.getSeries`
 `id` | The series ID string | _No equivalent_
+`type` | The series type string | _No equivalent_
 `update` | The [update](https://api.highcharts.com/class-reference/Highcharts.Series#update) function | `this.props.update`
 `remove` | The [remove](https://api.highcharts.com/class-reference/Highcharts.Series#remove) function | `this.props.remove`
 `setData` | The [addPlotBand](https://api.highcharts.com/class-reference/Highcharts.Series#setData) function | `this.props.setData`
