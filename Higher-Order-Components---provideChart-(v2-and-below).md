@@ -1,4 +1,4 @@
-# `provideChart`
+# `provideChart` (v2 and below)
 This HOC injects the following props:
 * `getChart` - Returns the Highcharts chart instance
 * `getChartType` - Returns `chart` or `stockChart` depending on the whether the chart is a Highcharts chart, or Highstock chart
