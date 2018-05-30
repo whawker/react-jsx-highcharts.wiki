@@ -10,13 +10,14 @@ this.props.getSeries();
 // Which returns an object with props
 ```
 
-Object Property | Description | v2 Equivalent
---- | --- | ---
-`object` | The Highcharts series instance | `this.props.getSeries`
-`id` | The series ID string | _No equivalent_
-`update` | The [update](https://api.highcharts.com/class-reference/Highcharts.Series#update) function | `this.props.update`
-`remove` | The [remove](https://api.highcharts.com/class-reference/Highcharts.Series#remove) function | `this.props.remove`
-`setData` | The [addPlotBand](https://api.highcharts.com/class-reference/Highcharts.Series#setData) function | `this.props.setData`
-`setVisible` | The [removePlotBand](https://api.highcharts.com/class-reference/Highcharts.Series#setVisible) function | `this.props.setVisible`
+Object Property | Description
+--- | ---
+`object` | The Highcharts series instance
+`id` | The series ID string
+`type` | The series type string
+`update` | The [update](https://api.highcharts.com/class-reference/Highcharts.Series#update) function
+`remove` | The [remove](https://api.highcharts.com/class-reference/Highcharts.Series#remove) function
+`setData` | The [addPlotBand](https://api.highcharts.com/class-reference/Highcharts.Series#setData) function
+`setVisible` | The [removePlotBand](https://api.highcharts.com/class-reference/Highcharts.Series#setVisible) function
 
 The functions are bound to the series instance, to maintain default Highcharts behaviour
