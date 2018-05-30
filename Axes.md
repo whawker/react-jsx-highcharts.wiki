@@ -1,16 +1,20 @@
 React JSX Highcharts supports X, Y and Z axes via it's `<XAxis />`, `<YAxis />` and `<ZAxis />` components.
 
 #### `<YAxis />`
-**Note**: Requires an [[id prop|id-props-(important!)]]
+**Note**: For v1 and v2 users, this requires an [[id prop|id-props-(important!)]]
 
 Just like [Highcharts](http://api.highcharts.com/highcharts/yAxis.type), defaults to type `linear`, if no type provided.
 
 #### `<XAxis />`
-**Note**: Has a default `id` of `xAxis`
 
-Has a different default `type` depending on chart context - the same behaviour has Highcharts/Highstock
-* When contained in a `<HighchartsChart />`, defaults to type `linear`.
-* When contained in a `<HighchartsStockChart/>`, defaults to type `datetime`.
+Has a different defaults depending on chart context
+* When contained in a `<HighchartsChart />`
+  * Defaults to type `linear`
+  * Defaults to an ID which is a UUID (v3+)
+
+* When contained in a `<HighchartsStockChart/>`
+  * Defaults to type `datetime`
+  * Enforces an ID of `xAxis`
 
 #### `<ZAxis />`
 **Note**: has a default `id` of `zAxis` that *cannot* be overridden (as you can only have one Z axis)
