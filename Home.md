@@ -1,4 +1,5 @@
-# Intro
+![React JSX Highcharts](https://user-images.githubusercontent.com/2003804/40681848-2d0f5ce2-6382-11e8-8ce9-cd49c409ad2e.png)
+
 The intention of this library is to provide a very thin abstraction of Highcharts using React components. This has been achieved by passing Highcharts configuration options as component props.
 
 In the vast majority of cases, the name of the configuration option, and the name of the component prop are the same.
