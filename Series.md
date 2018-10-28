@@ -5,7 +5,9 @@ React JSX Highcharts provides multiple components for all the different series t
 **Note** In the vast majority of cases, a series should be wrapped in an [[Axis|Axes]] component.
 
 Currently React JSX Highcharts provides [these series types](https://github.com/whawker/react-jsx-highcharts/blob/48c9a04fb115b33597f8f93e4f77f295241aa48f/packages/react-jsx-highcharts/src/index.js#L27-L63)
+
 React JSX *Highstock* provides all of the above, and [these additional types](https://github.com/whawker/react-jsx-highcharts/blob/48c9a04fb115b33597f8f93e4f77f295241aa48f/packages/react-jsx-highstock/src/index.js#L11-L14)
+
 React JSX *Highmaps* provides these [map series types](https://github.com/whawker/react-jsx-highcharts/blob/48c9a04fb115b33597f8f93e4f77f295241aa48f/packages/react-jsx-highmaps/src/index.js#L26-L30)
 
 If you find the series component you need is missing you can use the `Series` directly `<Series type="someType" />`
