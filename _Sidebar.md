@@ -2,7 +2,6 @@
 * [[Intro|Home]]
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
-* [[id props (important!)|id-props-(important!)]]
 * [[Immutable.js Support|Immutable.js-Support]]
 * [[Highcharts error #17|Highcharts-error-#17]]
 
@@ -20,3 +19,4 @@
 # Upgrade guides
 * [[Upgrading from 2.x to 3.x|Upgrading-from-2.x-to-3.x]]
 * [[Upgrading from 1.x to 2.x|Upgrading-from-1.x-to-2.x]]
+* [[id props (v1 & v2)|id-props-(important!)]]
