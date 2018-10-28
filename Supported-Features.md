@@ -40,3 +40,15 @@ const plotOptions = {
 * [`navigator`](http://api.highcharts.com/highstock/navigator) via `<Navigator />`
 * [`rangeSelector`](http://api.highcharts.com/highstock/rangeSelector) via `<RangeSelector />`
 * [`scrollbar`](http://api.highcharts.com/highstock/scrollbar) via `<Scrollbar />`
+
+##### Highmaps
+* [`chart`](http://api.highcharts.com/highmaps/chart) via `<Chart />`
+* [`credits`](http://api.highcharts.com/highmaps/credits) via `<Credits />`
+* [`legend`](http://api.highcharts.com/highmaps/legend) via `<Legend />`
+* [`series`](http://api.highcharts.com/highmaps/series) see [[Series|Series]]
+* [`subtitle`](http://api.highcharts.com/highmaps/subtitle) via `<Subtitle />`
+* [`title`](http://api.highcharts.com/highmaps/title) via `<Title />`
+* [`tooltip`](http://api.highcharts.com/highmaps/tooltip) via `<Tooltip />`
+* [`mapNavigation`](http://api.highcharts.com/highmaps/mapNavigation) via `<MapNavigation>`
+* [`mapNavigation`](http://api.highcharts.com/highmaps/mapNavigation) via `<MapNavigation>`
+* [`xAxis`](http://api.highcharts.com/highmaps/xAxis) and [`yAxis`](http://api.highcharts.com/highmaps/yAxis) see [[Axes|Axes]]
