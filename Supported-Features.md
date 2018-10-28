@@ -31,7 +31,7 @@ const plotOptions = {
 * [`subtitle`](http://api.highcharts.com/highcharts/subtitle) via `<Subtitle />`
 * [`title`](http://api.highcharts.com/highcharts/title) via `<Title />`
 * [`tooltip`](http://api.highcharts.com/highcharts/tooltip) via `<Tooltip />`
-* [`xAxis`](http://api.highcharts.com/highcharts/xAxis) and [`yAxis`](http://api.highcharts.com/highcharts/yAxis) see [[Axes|Axes]]
+* [`xAxis`](http://api.highcharts.com/highcharts/xAxis), [`yAxis`](http://api.highcharts.com/highcharts/yAxis) and [`zAxis`](http://api.highcharts.com/highcharts/zAxis) see [[Axes|Axes]]
 * [`plotBands`](http://api.highcharts.com/highcharts/xAxis.plotBands) via `<PlotBand />` - must be a child of the appropriate axis
 * [`plotLines`](http://api.highcharts.com/highcharts/xAxis.plotLines) via `<PlotLine />` - must be a child of the appropriate axis
 
