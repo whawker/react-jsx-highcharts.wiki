@@ -3,7 +3,7 @@
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
 * [[Immutable.js Support|Immutable.js-Support]]
-* [[Gauge and Polar charts|Gauge-and-Polar]]
+* [[Gauge and Polar charts|Gauge-and-Polar-charts]]
 # Common issues
 * [[Highcharts error #17|Highcharts-error-#17]]
 
