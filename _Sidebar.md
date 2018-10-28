@@ -1,7 +1,5 @@
 # Basics
 * [[Intro|Home]]
-* [[Upgrading from 2.x to 3.x|Upgrading-from-2.x-to-3.x]]
-* [[Upgrading from 1.x to 2.x|Upgrading-from-1.x-to-2.x]]
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
 * [[id props (important!)|id-props-(important!)]]
@@ -18,3 +16,7 @@
 * [[3D Charts|3D-Charts]]
 * [[Navigator Series (Highstock)|Navigator-Series-(Highstock)]]
 * [[Debugging|Debugging]]
+
+# Upgrade guides
+* [[Upgrading from 2.x to 3.x|Upgrading-from-2.x-to-3.x]]
+* [[Upgrading from 1.x to 2.x|Upgrading-from-1.x-to-2.x]]
