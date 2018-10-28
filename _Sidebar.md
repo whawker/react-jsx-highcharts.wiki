@@ -6,6 +6,7 @@
 * [[Gauge and Polar charts|Gauge-and-Polar-charts]]
 # Common issues
 * [[Highcharts error #17|Highcharts-error-#17]]
+* [[stockChart is not a function|stockChart-is-not-a-function]]
 
 # Components
 * [[Axes|Axes]]
