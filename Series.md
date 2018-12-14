@@ -4,7 +4,7 @@ React JSX Highcharts provides multiple components for all the different series t
 
 **Note** In the vast majority of cases, a series should be wrapped in an [[Axis|Axes]] component.
 
-Currently React JSX Highcharts provides [these series types](https://github.com/whawker/react-jsx-highcharts/blob/48c9a04fb115b33597f8f93e4f77f295241aa48f/packages/react-jsx-highcharts/src/index.js#L27-L63)
+Currently React JSX Highcharts provides [these series types](https://github.com/whawker/react-jsx-highcharts/blob/ef6e0e555730a77aee69f3fc39e06681cd509613/packages/react-jsx-highcharts/src/index.js#L29-L69)
 
 React JSX *Highstock* provides all of the above, and [these additional types](https://github.com/whawker/react-jsx-highcharts/blob/48c9a04fb115b33597f8f93e4f77f295241aa48f/packages/react-jsx-highstock/src/index.js#L11-L14)
 
