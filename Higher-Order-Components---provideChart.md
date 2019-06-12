@@ -19,5 +19,6 @@ Object Property | Description
 `setTitle` | The [setTitle](https://api.highcharts.com/class-reference/Highcharts.Chart#setTitle) function
 `showLoading` | The [showLoading](https://api.highcharts.com/class-reference/Highcharts.Chart#showLoading) function
 `hideLoading` | The [hideLoading](https://api.highcharts.com/class-reference/Highcharts.Chart#hideLoading) function
+`setSize`  | (Added 3.6.0) The [setSize](https://api.highcharts.com/class-reference/Highcharts.Chart#setSize) function
 
 The functions are bound to the chart instance, to maintain default Highcharts behaviour
