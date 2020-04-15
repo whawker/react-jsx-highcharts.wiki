@@ -1,4 +1,6 @@
-React JSX Highcharts and Highstock support using [Immutable.js](https://facebook.github.io/immutable-js) data structures as series data. *N.B.* [Reasons to use Immutable structures](https://facebook.github.io/react/docs/optimizing-performance.html#using-immutable-data-structures)
+> ⚠️ This documentation refers to features that were deprecated in version 4
+
+React JSX Highcharts and Highstock (prior to version 4) support using [Immutable.js](https://facebook.github.io/immutable-js) data structures as series data. *N.B.* [Reasons to use Immutable structures](https://facebook.github.io/react/docs/optimizing-performance.html#using-immutable-data-structures)
 
 There is no extra configuration required, simply pass the Immutable structure via the `data` prop as you would normally.
 
