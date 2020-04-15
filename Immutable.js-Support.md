@@ -1,4 +1,4 @@
-> ⚠️ This documentation refers to features that were deprecated in version 4
+> ## ⚠️ This documentation refers to features that are now deprecated
 
 React JSX Highcharts and Highstock (prior to version 4) support using [Immutable.js](https://facebook.github.io/immutable-js) data structures as series data. *N.B.* [Reasons to use Immutable structures](https://facebook.github.io/react/docs/optimizing-performance.html#using-immutable-data-structures)
 
