@@ -2,7 +2,6 @@
 * [[Intro|Home]]
 * [[Highcharts or Highstock?|Highcharts-or-Highstock?]]
 * [[Supported Features|Supported-Features]]
-* [[Immutable.js Support|Immutable.js-Support]]
 * [[Gauge and Polar charts|Gauge-and-Polar-charts]]
 # Common issues
 * [[Highcharts error #17|Highcharts-error-#17]]
@@ -11,7 +10,6 @@
 # Components
 * [[Axes|Axes]]
 * [[Series|Series]]
-* [[Higher Order Components|Higher-Order-Components]]
 
 # Helpers
 * [[Sparklines|Sparklines]]
@@ -21,5 +19,7 @@
 
 # Upgrade guides
 * [[Upgrading from 2.x to 3.x|Upgrading-from-2.x-to-3.x]]
-* [[Upgrading from 1.x to 2.x|Upgrading-from-1.x-to-2.x]]
-* [[id props (v1 & v2)|id-props-(important!)]]
+
+# Deprecated guides
+* [[Immutable.js Support|Immutable.js-Support]]
+* [[Higher Order Components|Higher-Order-Components]]
